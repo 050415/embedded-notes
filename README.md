@@ -4,4 +4,5 @@
 
 ## 文章
 
+- [DHT 和 DS18B20 时好时坏？先查时序、上拉和校验，再换传感器](./articles/2026-12-05-dht-ds18b20.md)（2026-12-05，[知乎](https://zhuanlan.zhihu.com/p/2112506752889533445)）
 - [TinyML 入门该怎么走：先别上摄像头，从 IMU 动作识别开始](./articles/2026-12-04-tinyml-rumen.md)（2026-12-04，[知乎](https://zhuanlan.zhihu.com/p/2112139712978867278)）
